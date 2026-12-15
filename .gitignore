@@ -1,0 +1,9 @@
+﻿# Sleep data (30 MB) - the program downloads it automatically
+data/
+
+# Charts from the old version of the program
+chart1_real_data.png
+chart2_simulation.png
+chart3_whole_night.png
+
+__pycache__/
